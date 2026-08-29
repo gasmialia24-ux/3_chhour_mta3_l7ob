@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>3 chhour mta3 l7ob ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- PAGE DE MOT DE PASSE -->
+<div id="password-screen">
+
+    <div class="password-box">
+
+        <div class="lock">🔐</div>
+
+        <h1>Notre histoire ❤️</h1>
+
+        <p>Entre le mot de passe pour découvrir notre histoire...</p>
+
+        <input
+            type="password"
+            id="password-input"
+            placeholder="Mot de passe"
+        >
+
+        <button onclick="checkPassword()">
+            Entrer ❤️
+        </button>
+
+        <p id="password-error">
+            Mot de passe incorrect 😅
+        </p>
+
+    </div>
+
+</div>
+
+    <!-- =================================
+         SCENE 00 - INTRO
+    ================================== -->
+
+    <section class="scene active" id="scene0">
+
+        <div class="cinema-light"></div>
+
+        <div class="scene-content intro-content">
+
+            <p class="small-title">A FILM BY ALIA</p>
+
+            <h1 class="main-title">
+                Une histoire...
+            </h1>
+
+            <p class="subtitle">
+                que je n'aurais jamais imaginé vivre.
+            </p>
+
+            <button onclick="nextScene()">
+                ▶ Commencer
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         SCENE 01 - ALIA
+    ================================== -->
+
+    <section class="scene" id="scene1">
+
+        <div class="scene-content">
+
+            <p class="scene-number">SCENE 01</p>
+
+            <img
+                src="images/alia.jpg"
+                class="portrait"
+                alt="Alia"
+                  style="width:230px; height:300px; object-fit:cover;"
+            >
+
+            <p class="small-text">
+                Ena...
+            </p>
+
+            <h1>
+                Alia <span>♥</span>
+            </h1>
+
+            <p class="story-text">
+                w bech n7kilek 3la a7la 7keya saretli...
+                <br>
+                7keya ma kontch na3ref elli bech twalli
+                a7la 7keya fi 7yeti.
+            </p>
+
+            <button onclick="nextScene()">
+                Kammel l7keya →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         SCENE 02 - OUSSEMA
+    ================================== -->
+
+    <section class="scene" id="scene2">
+
+        <div class="scene-content">
+
+            <p class="scene-number">SCENE 02</p>
+
+            <img
+                src="images/oussema.jpg"
+                class="portrait"
+                alt="Oussema"
+            >
+
+            <h1>
+                Oussema <span>♥</span>
+            </h1>
+
+            <p class="story-text">
+
+                el rajel elli walla a3z ensen 3andi...
+                <br><br>
+
+                elli y7ebni, ihess biya w dima lehi biya.
+                <br><br>
+
+                W kol nhar...
+                <br>
+                fi 3ini izid yezyen.
+
+            </p>
+
+            <button onclick="nextScene()">
+                Kammel →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         SCENE 03 - RENCONTRE
+    ================================== -->
+
+    <section class="scene" id="scene3">
+
+        <div class="scene-content">
+
+            <p class="scene-number">SCENE 03</p>
+
+            <p class="small-title">
+                THE BEGINNING
+            </p>
+
+            <h1>
+                Kol chay bda...
+            </h1>
+
+            <div class="story-box">
+
+                <p>
+                    Kol chay bda awel ma ghsarna lel b3athna...
+                </p>
+
+                <p>
+                    Ma kontch fibeli bih yekhdem ghadi.
+                    Awel mara ki khalaset,
+                    ma jech hka m3aya.
+                </p>
+
+                <p>
+                    9aad fi mokhi...
+                </p>
+
+                <p>
+                    Yekhi rja3et.
+                    Ama el mara hethi hka m3aya
+                    w 5dha l'Instagram mte3i.
+                </p>
+
+                <p class="highlight">
+                    Ama ma kontch na3ref elli el mara thenya
+                    bech tkoun sabab fi a7la 7keya... ❤️
+                </p>
+
+            </div>
+
+            <button onclick="nextScene()">
+                W ba3ed... →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         SCENE 04 - 29 MAI
+    ================================== -->
+
+    <section class="scene special-date" id="scene4">
+
+        <div class="scene-content">
+
+            <p class="small-title">
+                AND THEN...
+            </p>
+
+            <h1 class="date">
+                29.05.2026
+            </h1>
+
+            <p class="story-text">
+
+                nhar elli bdet fih 7keyetna...
+
+            </p>
+
+            <div class="big-heart">
+                ♥
+            </div>
+
+            <p class="story-text">
+                nhar elli ma3adech fama
+                Alia wa7adha...
+                <br><br>
+                wla Oussema wa7dou...
+                <br><br>
+                <strong>Walla fama 7na.</strong>
+            </p>
+
+            <button onclick="nextScene()">
+                Chouf l7keya →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         SCENE 05 - PREMIER DATE
+    ================================== -->
+
+    <section class="scene" id="scene5">
+
+        <div class="scene-content">
+
+            <p class="scene-number">
+                SCENE 05
+            </p>
+
+            <p class="small-title">
+                AWEL DATE
+            </p>
+
+            <img
+                src="images/souvenir1.jpg"
+                class="memory-photo"
+                alt="Notre premier date"
+            >
+
+            <div class="story-box">
+
+                <p>
+                    Mchina lel kahwa esmha El Kiteb...
+                </p>
+
+                <p>
+                    Ba3ed mchina lel vue mezyena. ❤️
+                </p>
+
+                <p>
+                    Awel date...
+                    awel souvenir men barcha
+                    souvenirs mte3na.
+                </p>
+
+            </div>
+
+            <button onclick="nextScene()">
+                Souvenir suivant →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         SCENE 06 - PETITS MOMENTS
+    ================================== -->
+
+    <section class="scene" id="scene6">
+
+        <div class="scene-content">
+
+            <p class="scene-number">
+                SCENE 06
+            </p>
+
+            <h1>
+                Les petites choses...
+            </h1>
+
+            <p class="story-text">
+                Fama des détails sghar...
+                ama pour moi ya3niw barcha.
+            </p>
+
+            <div class="memory-grid">
+
+                <img src="images/souvenir2.jpg" alt="Souvenir">
+
+                <img src="images/souvenir3.jpg" alt="Souvenir">
+
+                <img src="images/souvenir4.jpg" alt="Souvenir">
+
+            </div>
+
+            <p class="story-text">
+
+                Kifech nemchilou lel magasin
+                bech ynajem yok3ed yoghsorli men b3id... ❤️
+
+            </p>
+
+            <button onclick="nextScene()">
+                Kammel →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         SCENE 07 - HUMOUR
+    ================================== -->
+
+    <section class="scene funny-scene" id="scene7">
+
+        <div class="scene-content">
+
+            <p class="scene-number">
+                SCENE 07
+            </p>
+
+            <p class="small-title">
+                THE UNEXPECTED SCENE 😂
+            </p>
+
+            <h1>
+                Houni...
+            </h1>
+
+            <p class="story-text">
+
+                Kontou fi vue...
+                <br><br>
+
+                w zouz 3bed 3la moto wa9fou...
+                <br><br>
+
+                w bdew ytbassou
+                b soute yodh7ek barcha. 😂
+
+            </p>
+
+            <div class="laugh">
+                😂 ❤️ 😂
+            </div>
+
+            <p class="story-text">
+                Ma kontch nestana l scene hethi
+                fi film mte3na. 😂
+            </p>
+
+            <button onclick="nextScene()">
+                El scene elli ba3dha →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         SCENE 08 - ANNIVERSAIRE
+    ================================== -->
+
+    <section class="scene birthday-scene" id="scene8">
+
+        <div class="scene-content">
+
+            <p class="scene-number">
+                SCENE 08
+            </p>
+
+            <p class="small-title">
+                00:00
+            </p>
+
+            <h1>
+                Un moment que
+                <br>
+                ma nنساهش.
+            </h1>
+
+            <div class="story-box">
+
+                <p>
+                    9ali a3tini papier...
+                </p>
+
+                <p>
+                    9otlou ma3andich...
+                </p>
+
+                <p>
+                    Ama howa kan 7adherli lingette
+                    kbal nos el lile.
+                </p>
+
+                <p>
+                    Ki doret...
+                    kenet nos el lile kad kad.
+                </p>
+
+                <p>
+                    3tani bousa fi khadi...
+                </p>
+
+                <p class="highlight">
+                    w 9ali :
+                    nchallah kol 3am w enti bkhir.
+                </p>
+
+                <p>
+                    w 3ana9ni. ❤️
+                </p>
+
+            </div>
+
+            <button onclick="nextScene()">
+                ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         SCENE 09 - VIDEOS
+    ================================== -->
+
+ <!-- =================================
+     SCENE 09 - VIDEOS
+================================== -->
+
+<section class="scene" id="scene9">
+
+    <div class="scene-content">
+
+        <p class="scene-number">
+            SCENE 09
+        </p>
+
+        <p class="small-title">
+            NOS SOUVENIRS EN MOUVEMENT
+        </p>
+
+        <h1>
+            Des petits morceaux de nous ❤️
+        </h1>
+
+        <div class="videos">
+
+            <!-- VIDEO 1 -->
+            <div class="video-card">
+
+                <video controls playsinline>
+                    <source src="./videos/video1.mp4" type="video/mp4">
+                </video>
+
+            </div>
+
+
+            <!-- VIDEO 2 -->
+            <div class="video-card">
+
+                <video controls playsinline>
+                    <source src="./videos/video2.mp4" type="video/mp4">
+                </video>
+
+            </div>
+
+
+            <!-- VIDEO 3 -->
+            <div class="video-card">
+
+                <video controls playsinline>
+                    <source src="./videos/video3.mp4" type="video/mp4">
+                </video>
+
+            </div>
+
+        </div>
+
+        <button onclick="nextScene()">
+            Continuer notre histoire →
+        </button>
+
+    </div>
+
+</section>
+
+
+    <!-- =================================
+         SCENE 10 - GALERIE
+    ================================== -->
+
+    <section class="scene" id="scene10">
+
+        <div class="scene-content">
+
+            <p class="scene-number">
+                SCENE 10
+            </p>
+
+            <h1>
+                Juste nous. ❤️
+            </h1>
+
+            <div class="gallery">
+
+                <img src="images/souvenir5.jpg" alt="Souvenir">
+
+                <img src="images/souvenir6.jpg" alt="Souvenir">
+
+                <img src="images/souvenir7.jpg" alt="Souvenir">
+
+            </div>
+
+            <button onclick="nextScene()">
+                Une dernière chose... →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         SCENE 11 - COMMENT JE LE VOIS
+    ================================== -->
+
+    <section class="scene" id="scene11">
+
+        <div class="scene-content">
+
+            <p class="scene-number">
+                SCENE 11
+            </p>
+
+            <p class="small-title">
+                OUSSEMA
+            </p>
+
+            <h1>
+                Comment je te vois...
+            </h1>
+
+            <p class="story-text big-text">
+
+                Rajel m3aya lehi biya...
+                <br><br>
+
+                y7ebni...
+                <br><br>
+
+                w mezyen.
+                <br><br>
+
+                W kol nhar izid yezyen.
+                ❤️
+
+            </p>
+
+            <button onclick="nextScene()">
+                W ena... →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         SCENE 12 - CE QUE JE RESSENS
+    ================================== -->
+
+    <section class="scene" id="scene12">
+
+        <div class="scene-content">
+
+            <p class="scene-number">
+                SCENE 12
+            </p>
+
+            <h1>
+                Ki nkoun m3ak...
+            </h1>
+
+            <p class="story-text big-text">
+
+                n7ess rou7i مرتاحة...
+                <br><br>
+
+                nkoun far7ana...
+                <br><br>
+
+                metmena...
+                <br><br>
+
+                w n7ess barcha 7ob. ❤️
+
+            </p>
+
+            <button onclick="nextScene()">
+                Eftah l lettre 💌
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         SCENE 13 - LETTRE
+    ================================== -->
+
+    <section class="scene letter-scene" id="scene13">
+
+        <div class="scene-content">
+
+            <p class="scene-number">
+                SCENE 13
+            </p>
+
+            <div class="envelope">
+                💌
+            </div>
+
+            <h1>
+                Pour Oussema
+            </h1>
+
+            <div class="letter">
+
+                <p>
+                    Habibi...
+                </p>
+
+                <p>
+                    N7ebbek men 9albi...
+                </p>
+
+                <p>
+                    w n7ebek ta3ref elli ma fama chay
+                    bech ifara9 binetna bkodret Rabbi.
+                </p>
+
+                <p>
+                    Enti a7la ensen fi 7yeti...
+                </p>
+
+                <p>
+                    w n7ebbek barcha. ❤️
+                </p>
+
+            </div>
+
+            <button onclick="nextScene()">
+                ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         SCENE 14 - SECRET
+    ================================== -->
+
+    <section class="scene secret-scene" id="scene14">
+
+        <div class="scene-content">
+
+            <p class="scene-number">
+                SCENE 14
+            </p>
+
+            <p class="small-title">
+                SECRET
+            </p>
+
+            <h1>
+                Fama 7aja okhra...
+            </h1>
+
+            <div class="secret-box" onclick="revealSecret()">
+
+                🔐
+
+                <p>
+                    Odhghot houni
+                </p>
+
+            </div>
+
+            <p
+                id="secret-message"
+                class="secret-message"
+            >
+                Enti a7la 7aja saritli. ❤️
+            </p>
+
+            <button onclick="nextScene()">
+                Kammel lel finale →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         SCENE 15 - FINALE
+    ================================== -->
+
+    <section class="scene finale" id="scene15">
+
+        <div class="scene-content">
+
+            <p class="small-title">
+                THE END...
+            </p>
+
+            <h1 class="final-title">
+                3 chhour
+                <br>
+                mta3 l7ob ❤️
+            </h1>
+
+            <p class="story-text">
+
+                3 chhour...
+                <br><br>
+
+                ama barcha souvenirs.
+                <br><br>
+
+                W hedha juste le début...
+
+            </p>
+
+            <div class="final-heart">
+                ♥
+            </div>
+
+            <p class="continue">
+                The story continues...
+            </p>
+
+            <button onclick="restartFilm()">
+                ↻ Rejouer notre histoire
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
